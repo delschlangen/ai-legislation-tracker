@@ -1,10 +1,10 @@
 # AI Legislation Landscape Dashboard
 
-**Report generated:** 2026-11-25
+**Report generated:** 2026-12-11
 
-**Total Items Tracked:** 47
+**Total Items Tracked:** 48
 
-**Data Verified:** 2024-12-24 to 2026-11-24
+**Data Verified:** 2024-12-24 to 2026-12-11
 
 
 ## Overview
@@ -12,7 +12,7 @@
 | Category | Count |
 |----------|-------|
 | US Federal Actions | 13 |
-| US State Bills | 19 |
+| US State Bills | 20 |
 | International Frameworks | 15 |
 
 ## US Federal Actions
@@ -37,7 +37,7 @@
 
 ## US State Legislation
 
-**Enacted:** 17 | **Superseded:** 1 | **Vetoed:** 1
+**Enacted:** 18 | **Superseded:** 1 | **Vetoed:** 1
 
 | State | Bill | Title | Status | Effective |
 |-------|------|-------|--------|-----------|
@@ -60,6 +60,7 @@
 | Connecticut | SB 5 | Connecticut Artificial Intelligence... | ✅ enacted | 2026-10-01 |
 | Illinois | SB 315 | Artificial Intelligence Safety Meas... | ✅ enacted | 2027-01-01 |
 | California | SB 942, as amended by AB 853 | California AI Transparency Act | ✅ enacted | 2026-08-02 |
+| Colorado | HB 26-1263 | Conversational Artificial Intellige... | ✅ enacted | 2027-01-01 |
 
 ## International Frameworks
 
@@ -92,8 +93,8 @@
 | `genai` | 6 |
 | `transparency` | 6 |
 | `safety` | 6 |
+| `disclosure` | 6 |
 | `voluntary` | 5 |
-| `disclosure` | 5 |
 | `principles` | 4 |
 | `china` | 4 |
 | `international` | 4 |
@@ -102,9 +103,9 @@
 
 | Date | Jurisdiction | Item | What happens |
 |------|--------------|------|--------------|
-| 2026-12-02 | European Union | EU AI Act | Prohibitions on non-consensual intimate imagery and CSAM-generating systems apply, added by Regulation (EU) 2026/1744 |
 | 2027-01-01 | California | California AI Transparency Act | Large online platform and generative AI hosting platform duties begin |
 | 2027-01-01 | Colorado | Automated Decision-Making Technology in Consequent | Takes effect |
+| 2027-01-01 | Colorado | Conversational Artificial Intelligence Service Ope | Takes effect |
 | 2027-01-01 | Illinois | Artificial Intelligence Safety Measures Act | Takes effect |
 | 2027-01-01 | New York | Responsible AI Safety and Education (RAISE) Act | Takes effect |
 | 2027-08-02 | European Union | EU AI Act | National regulatory sandboxes due, moved by Regulation (EU) 2026/1744 |

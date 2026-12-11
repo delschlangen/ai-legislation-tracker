@@ -21,11 +21,11 @@
       },
       {
         "date": "2026-08-02",
-        "description": "Article 50 transparency obligations apply"
+        "description": "Article 50 transparency obligations generally apply; Article 111(4) provides a transition for certain existing systems"
       },
       {
         "date": "2026-12-02",
-        "description": "Prohibitions on non-consensual intimate imagery and CSAM-generating systems apply, added by Regulation (EU) 2026/1744"
+        "description": "Prohibitions on non-consensual intimate imagery and CSAM-generating systems apply, added by Regulation (EU) 2026/1744; Article 50(2) marking and detectability deadline for providers of covered synthetic-content systems placed on the market before 2026-08-02"
       },
       {
         "date": "2027-08-02",
@@ -44,7 +44,7 @@
     "key_provisions": [
       "Prohibited practices and AI literacy duties applicable since 2025-02-02",
       "General-purpose AI model obligations applicable since 2025-08-02",
-      "Article 50 transparency obligations applicable since 2026-08-02",
+      "Article 50 transparency obligations generally apply from 2026-08-02; under Article 111(4), providers of covered synthetic-content systems placed on the market before that date had until 2026-12-02 to comply with Article 50(2)",
       "Annex III stand-alone high-risk obligations deferred to 2027-12-02",
       "Annex I high-risk obligations embedded in regulated products deferred to 2028-08-02",
       "Penalties up to EUR 35 million or 7 percent of worldwide annual turnover"
@@ -61,11 +61,11 @@
       "binding",
       "eu"
     ],
-    "last_verified": "2026-09-17",
+    "last_verified": "2026-12-10",
     "title": "EU AI Act",
     "effective_date": "2024-08-01",
     "amended_by": "intl-011",
-    "verification": "secondary"
+    "verification": "primary"
   },
   {
     "id": "intl-002",
@@ -311,7 +311,8 @@
       "Annex I embedded high-risk obligations moved to 2028-08-02",
       "National regulatory sandboxes moved to 2027-08-02",
       "Adds prohibitions on non-consensual intimate imagery and CSAM-generating systems from 2026-12-02",
-      "Leaves Article 5 prohibitions, GPAI duties and Article 50 transparency in place"
+      "Keeps earlier Article 5 prohibitions and GPAI duties in place and preserves the general Article 50 application date",
+      "New Article 111(4) sets a 2026-12-02 deadline for Article 50(2) marking and detectability by providers of covered synthetic-content systems placed on the market before 2026-08-02"
     ],
     "source_url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
     "tags": [
@@ -321,8 +322,8 @@
       "comprehensive"
     ],
     "amends": "intl-001",
-    "last_verified": "2026-09-17",
-    "verification": "secondary"
+    "last_verified": "2026-12-10",
+    "verification": "primary"
   },
   {
     "id": "intl-012",

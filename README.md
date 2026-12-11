@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Legislation%20Tracked-47-blue?style=for-the-badge" alt="Legislation Tracked"/>
+  <img src="https://img.shields.io/badge/Legislation%20Tracked-48-blue?style=for-the-badge" alt="Legislation Tracked"/>
   <img src="https://img.shields.io/badge/Jurisdictions-22-green?style=for-the-badge" alt="Jurisdictions"/>
   <img src="https://img.shields.io/badge/Python-3.7+-yellow?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <a href="LICENSE">
@@ -52,7 +52,7 @@ This repo provides:
 
 ## Data Currency
 
-> **Last full review: September 2026. 47 entries across 22 jurisdictions.**
+> **Last full review: September 2026. 48 entries across 22 jurisdictions.**
 >
 > A targeted update on 2026-11-24 added three entries and corrected one. Each entry's own `last_verified` date says when it was last checked; the site shows the range, and the weekly report lists any entry not checked in six months.
 
@@ -99,9 +99,9 @@ This dataset deliberately tracks **notable frameworks and instruments with opera
 | Category | Total | Enacted, active or adopted | Pending | Superseded, expired, vetoed, rescinded or enjoined |
 |:---------|:-----:|:--------------------------:|:-------:|:--------------------------------------------------:|
 | US Federal | 13 | 11 | — | 2 |
-| US State | 19 | 17 | — | 2 |
+| US State | 20 | 18 | — | 2 |
 | International | 15 | 12 | 2 | 1 |
-| **Total** | **47** | **40** | **2** | **5** |
+| **Total** | **48** | **41** | **2** | **5** |
 
 Enacted does not always mean in force yet: some enacted laws have an effective date still to come. For what applies today, use the "In force today" filter on the [live site](https://delschlangen.github.io/ai-legislation-tracker/) or `python3 src/query_legislation.py --in-force`.
 
@@ -121,8 +121,8 @@ Enacted does not always mean in force yet: some enacted laws have an effective d
 
 | Date | Jurisdiction | Legislation | What happens |
 |:-----|:-------------|:------------|:-------------|
-| **2026-12-02** | European Union | [EU AI Act](https://delschlangen.github.io/ai-legislation-tracker/#intl-001) | Prohibitions on non-consensual intimate imagery and CSAM-generating systems apply |
 | **2027-01-01** | Colorado | [SB 26-189](https://delschlangen.github.io/ai-legislation-tracker/#state-011) | Replacement AI law takes effect |
+| **2027-01-01** | Colorado | [HB 26-1263](https://delschlangen.github.io/ai-legislation-tracker/#state-020) | Conversational AI service operator duties begin |
 | **2027-01-01** | New York | [RAISE Act](https://delschlangen.github.io/ai-legislation-tracker/#state-016) | Frontier model safety duties begin |
 | **2027-01-01** | Illinois | [SB 315](https://delschlangen.github.io/ai-legislation-tracker/#state-018) | Frontier AI safety duties and third-party audits begin |
 | **2027-01-01** | California | [AI Transparency Act](https://delschlangen.github.io/ai-legislation-tracker/#state-019) | Large online platform and hosting platform duties begin |
@@ -131,6 +131,8 @@ Enacted does not always mean in force yet: some enacted laws have an effective d
 | **2028-01-01** | California | [AI Transparency Act](https://delschlangen.github.io/ai-legislation-tracker/#state-019) | Capture-device makers must offer a latent disclosure option |
 | **2028-01-01** | Connecticut | [CART Act](https://delschlangen.github.io/ai-legislation-tracker/#state-017) | Last of the staggered obligations begin |
 | **2028-08-02** | European Union | [EU AI Act](https://delschlangen.github.io/ai-legislation-tracker/#intl-001) | Annex I embedded high-risk obligations apply |
+
+Colorado’s statutory dates above are separate from the [January 14, 2027 effective date for 4 CCR 904-6](https://www.sos.state.co.us/CCR/eDocketDetails.do?trackingNum=2026-00360), the implementing rules for both Colorado laws.
 
 This table is the one list of dates kept by hand, so two things guard it. Each row links to its record, and the tests fail if a row names a date that record does not have, or if the data has a future date with no row here. The weekly maintenance report flags a row once its date has passed. The [live site](https://delschlangen.github.io/ai-legislation-tracker/) computes the next six dates from the data on every visit, and `python3 src/generate_dashboard.py` prints the next ten.
 
