@@ -271,7 +271,7 @@
     "status": "enacted",
     "date_enacted": "2026-05-14",
     "effective_date": "2027-01-01",
-    "summary": "Repeals and reenacts the Colorado AI Act in narrower form. Replaces the risk-management regime for high-risk AI with a notice-and-transparency framework governing automated decision-making technology that materially influences a consequential decision.",
+    "summary": "Repeals and reenacts the Colorado AI Act in narrower form. Replaces the risk-management regime for high-risk AI with a notice-and-transparency framework governing automated decision-making technology that materially influences a consequential decision. Colorado’s implementing rules, 4 CCR 904-6, have a separately scheduled effective date of January 14, 2027.",
     "key_provisions": [
       "Drops risk management programs and annual impact assessments",
       "Pre-use notice before covered technology materially influences a consequential decision",
@@ -283,10 +283,11 @@
     "covered_decisions": [
       "Employment",
       "Education",
-      "Real estate",
-      "Financial services",
+      "Housing",
+      "Financial or lending services",
       "Insurance",
-      "Health care"
+      "Health care",
+      "Essential government services and public benefits"
     ],
     "source_url": "https://leg.colorado.gov/bills/sb26-189",
     "tags": [
@@ -296,8 +297,8 @@
       "consequential_decisions"
     ],
     "supersedes": "state-001",
-    "last_verified": "2026-09-17",
-    "verification": "secondary"
+    "last_verified": "2026-12-11",
+    "verification": "primary"
   },
   {
     "id": "state-012",
@@ -538,5 +539,32 @@
     ],
     "last_verified": "2026-11-24",
     "verification": "secondary"
+  },
+  {
+    "id": "state-020",
+    "state": "Colorado",
+    "bill_number": "HB 26-1263",
+    "title": "Conversational Artificial Intelligence Service Operator Requirements",
+    "status": "enacted",
+    "date_introduced": "2026-02-19",
+    "date_enacted": "2026-06-01",
+    "effective_date": "2027-01-01",
+    "summary": "Colorado's Chatbot Safety Act sets duties for operators of publicly accessible conversational AI services. It requires AI disclosures, age estimation, safeguards for known minors, and response protocols and reporting for prompts involving self-harm. Colorado’s implementing rules, 4 CCR 904-6, have a separately scheduled effective date of January 14, 2027.",
+    "key_provisions": [
+      "Disclose to users that the service is artificial intelligence",
+      "Use commercially reasonable or generally accepted methods to estimate user age",
+      "For known minors, provide protective settings and disclosures, avoid engagement rewards, and take technically feasible steps against specified harmful outputs",
+      "Implement required response protocols and report annually to the attorney general on the self-harm protocol",
+      "Do not represent chatbot output as provided or endorsed by, or equivalent to services from, specified licensed or certified professionals"
+    ],
+    "source_url": "https://leg.colorado.gov/bills/HB26-1263",
+    "tags": [
+      "chatbots",
+      "child_safety",
+      "disclosure",
+      "age_estimation"
+    ],
+    "last_verified": "2026-12-11",
+    "verification": "primary"
   }
 ]
