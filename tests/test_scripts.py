@@ -312,6 +312,18 @@ class DashboardTests(unittest.TestCase):
 
 
 class ExportTests(unittest.TestCase):
+    def test_extra_path_does_not_overwrite_the_first_file(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            source = Path(tmp) / "input.json"
+            target = Path(tmp) / "output.csv"
+            original = b'[{"sample": "keep this data"}]\n'
+            source.write_bytes(original)
+            done = run(SRC / "export_csv.py", str(source), str(target))
+            self.assertEqual(done.returncode, 2, text(done))
+            self.assertIn("usage:", text(done)[1].lower())
+            self.assertEqual(source.read_bytes(), original)
+            self.assertFalse(target.exists())
+
     def export(self):
         with tempfile.TemporaryDirectory() as tmp:
             target = Path(tmp) / "out.csv"
