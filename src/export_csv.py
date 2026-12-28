@@ -98,6 +98,10 @@ def write_csv(handle, records):
 
 
 def main():
+    if len(sys.argv) > 2:
+        print("Usage: export_csv.py [out.csv | -] (at most one output path)", file=sys.stderr)
+        return 2
+
     target = sys.argv[1] if len(sys.argv) > 1 else "ai_legislation.csv"
     if target in ("-h", "--help"):
         print(__doc__)
